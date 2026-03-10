@@ -1,0 +1,15 @@
+{
+  "name": "சத்துணவு பதிவேடு",
+  "short_name": "MDM App",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0f4ff",
+  "theme_color": "#0a2463",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135695.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
